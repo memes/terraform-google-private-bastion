@@ -1,5 +1,5 @@
 # Run tinyproxy in forward only mode
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 LABEL maintainer="Matthew Emes <memes@matthewemes.com>"
 
 RUN apk --no-cache add tinyproxy=1.11.3-r0 ca-certificates-bundle=20261020-r0
